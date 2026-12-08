@@ -118,3 +118,10 @@
 
 <!-- ============ ANIMATED FOOTER ============ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8743b,50:7a2e0e,100:1a1b27&height=120&section=footer" width="100%" alt="Footer" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SukhanovF/SukhanovF/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/SukhanovF/SukhanovF/output/github-snake.svg" alt="Contribution snake" width="100%" />
+  </picture>
+</p>
