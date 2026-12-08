@@ -80,6 +80,12 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SukhanovF&theme=tokyonight&hide_border=true&ring=E8743B&fire=E8743B&currStreakLabel=E8743B" alt="GitHub streak" />
 </p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SukhanovF/SukhanovF/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/SukhanovF/SukhanovF/output/github-snake.svg" alt="Contribution snake" width="100%" />
+  </picture>
+</p>
 
 <!-- ============ ANIMATED FOOTER ============ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8743b,50:7a2e0e,100:1a1b27&height=120&section=footer" width="100%" alt="Footer" />
