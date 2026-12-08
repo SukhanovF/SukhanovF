@@ -1,9 +1,9 @@
-<!-- ============ ANIMATED HEADER ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7a2e0e,100:e8743b&height=200&section=header&text=Filip%20Sukhanov&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20Student%20%C2%B7%203D%20Artist&descAlignY=58&descSize=18" width="100%" alt="Header" />
+<!-- ============ HERO ============ -->
+<p align="center">
+  <img src="hero.svg" width="100%" alt="Filip Sukhanov: Software Engineering student, backend and web developer, 3D artist" />
+</p>
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E8743B&center=true&vCenter=true&width=600&lines=Backend+%26+Web+Development;Java+%C2%B7+Spring+Boot+%C2%B7+React;Getting+into+Web+Application+Security;Building+worlds+in+Unreal+Engine+5" alt="Typing intro" />
 
 <p>
   <a href="mailto:filip_c@outlook.dk"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
@@ -118,10 +118,3 @@
 
 <!-- ============ ANIMATED FOOTER ============ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8743b,50:7a2e0e,100:1a1b27&height=120&section=footer" width="100%" alt="Footer" />
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SukhanovF/SukhanovF/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/SukhanovF/SukhanovF/output/github-snake.svg" alt="Contribution snake" width="100%" />
-  </picture>
-</p>
