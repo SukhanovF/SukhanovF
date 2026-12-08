@@ -1,6 +1,6 @@
 <!-- ============ HERO ============ -->
 <p align="center">
-  <img src="hero.svg" width="100%" alt="Filip Sukhanov: Software Engineering student, backend and web developer, 3D artist" />
+  <img src="hero.svg?v=2" width="100%" alt="Filip Sukhanov: Software Engineering student, backend and web developer, 3D artist" />
 </p>
 
 <div align="center">
@@ -19,7 +19,7 @@
 ### <img src="https://api.iconify.design/lucide/user.svg?color=%23e8743b" width="22" height="22" /> About me
 
 <p align="center">
-  <img src="about.svg" width="100%" alt="Filip.java: an animated About me" />
+  <img src="about.svg?v=2" width="100%" alt="Filip.java: an animated About me" />
 </p>
 
 ---
@@ -36,65 +36,30 @@
 
 ### <img src="https://api.iconify.design/lucide/folder.svg?color=%23e8743b" width="22" height="22" /> Featured projects
 
-<details>
-<summary><img src="https://api.iconify.design/lucide/calendar.svg?color=%23e8743b" width="16" height="16" /> <b>UniEvent</b> · Event platform for AAU CPH students · Node.js · Express · MongoDB</summary>
-<br/>
+<p align="center">
+  <img src="projects.svg?v=1" width="100%" alt="Featured projects: UniEvent, Meal Planner and P3" />
+</p>
 
-<img src="https://raw.githubusercontent.com/SukhanovF/AAU-Student-event-page/main/screenshots/overview.png" width="100%" alt="UniEvent" />
-
-- Full-stack web app where students can find, create and join student-led events
-- REST API with Express (create, edit, delete, attend) and MongoDB Atlas
-- Calendar with monthly and weekly view, search and category filters
-- MongoDB aggregation with `$lookup` to show who is attending
-- Figma prototypes, Think-Aloud usability tests and Jest unit tests
-- *2nd semester · group of 7 · Feb – May 2026*
-
-**[View project →](https://github.com/SukhanovF/AAU-Student-event-page)**
-
-</details>
-
-<details>
-<summary><img src="https://api.iconify.design/lucide/chef-hat.svg?color=%23e8743b" width="16" height="16" /> <b>Meal Planner</b> · Recipe suggestions from budget, time and ingredients · C</summary>
-<br/>
-
-<img src="https://raw.githubusercontent.com/SukhanovF/P1---Meal-prep-planner/main/demo.svg" width="100%" alt="Meal Planner" />
-
-- Terminal program that suggests recipes that fit your budget, time and number of portions
-- Ranks recipes by how many of your own ingredients they use, then by price
-- Modular C design: recipe structs, matching algorithm, sorting and a swappable price API
-- *1st semester · group of 6 · Oct 2025 – Jan 2026*
-
-**[View project →](https://github.com/SukhanovF/P1---Meal-prep-planner)**
-
-</details>
-
-<details>
-<summary><img src="https://api.iconify.design/lucide/shield-check.svg?color=%23e8743b" width="16" height="16" /> <b>P3 project</b> · <i>in progress</i> · Java · Spring Boot · React</summary>
-<br/>
-
-- 3rd semester project, coming soon
-
-</details>
-
-<sub>Click a project to see details</sub>
+<p align="center">
+  <a href="https://github.com/SukhanovF/AAU-Student-event-page"><img src="https://img.shields.io/badge/View-UniEvent-e8743b?style=for-the-badge&logo=github&logoColor=white" alt="UniEvent →" /></a>
+  <a href="https://github.com/SukhanovF/P1---Meal-prep-planner"><img src="https://img.shields.io/badge/View-Meal_Planner-e8743b?style=for-the-badge&logo=github&logoColor=white" alt="Meal Planner →" /></a>
+</p>
 
 ---
 
 ### <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23e8743b" width="22" height="22" /> Learning path
 
 <p align="center">
-  <img src="learning-path.svg" width="100%" alt="Learning path: skills from 1st to 3rd semester" />
+  <img src="learning-path.svg?v=2" width="100%" alt="Learning path: skills from 1st to 3rd semester" />
 </p>
 
 <details>
-<summary>Courses per semester</summary>
+<summary><b>Courses per semester</b></summary>
 <br/>
 
-| Semester | Project | Courses |
-|---|---|---|
-| **1st** · Fall 2025 | Meal Planner (C) | Imperative Programming (C) · Theoretical Foundations of CS · Problem-Based Learning |
-| **2nd** · Spring 2026 | UniEvent (web) | Algorithms & Data Structures · Internetworking & Web Programming · Design & Evaluation of User Interfaces · Probability & Linear Algebra |
-| **3rd** · Fall 2026 | P3 (Java, Spring) | Object-Oriented Programming · Systems Development · Databases & Software Architecture |
+<p align="center">
+  <img src="courses.svg?v=1" width="100%" alt="Courses per semester" />
+</p>
 
 </details>
 
@@ -103,7 +68,7 @@
 ### <img src="https://api.iconify.design/lucide/box.svg?color=%23e8743b" width="22" height="22" /> 3D work
 
 <p align="center">
-  <img src="3d-work.svg" width="100%" alt="3D work: Abandoned Amusement Park in Unreal Engine 5" />
+  <img src="3d-work.svg?v=2" width="100%" alt="3D work: Abandoned Amusement Park in Unreal Engine 5" />
 </p>
 
 <p align="center"><sub>More on <a href="https://www.cgtrader.com/designers/3drus">CGTrader</a> and <a href="https://www.turbosquid.com/Search/Artists/3DRUS">TurboSquid</a></sub></p>
