@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SukhanovF/AAU-Student-event-page"><img src="https://img.shields.io/badge/View-UniEvent-e8743b?style=for-the-badge&logo=github&logoColor=white" alt="UniEvent →" /></a>
+  <a href="https://github.com/SukhanovF/UniEvent"><img src="https://img.shields.io/badge/View-UniEvent-e8743b?style=for-the-badge&logo=github&logoColor=white" alt="UniEvent →" /></a>
   <a href="https://github.com/SukhanovF/P1---Meal-prep-planner"><img src="https://img.shields.io/badge/View-Meal_Planner-e8743b?style=for-the-badge&logo=github&logoColor=white" alt="Meal Planner →" /></a>
 </p>
 
